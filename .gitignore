@@ -1,0 +1,8 @@
+# Your real configuration - hosts, keys, exit IP. Never commit.
+config.psd1
+
+# Local scratch / logs
+*.log
+*.bak
+*.bak-*
+scratch/
